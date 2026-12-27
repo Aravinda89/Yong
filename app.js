@@ -34,11 +34,12 @@
     const next = LESSONS.find(l => !isDone(l.id)) || LESSONS[0];
     view.innerHTML = `<section class="band hero"><canvas class="flecks" aria-hidden="true"></canvas><div class="in">
       <div class="say1"><p class="big" lang="zh" aria-hidden="true">书法</p><h1>Learn Chinese calligraphy, from your first stroke to a finished scroll</h1>
-      <p>${LESSONS.length} lessons in <i>shūfǎ</i>, with a brush you can use right here. Write over the red character: go slowly for a thick line and flick away for a point.</p>
+      <p>${LESSONS.length} lessons in <i>shūfǎ</i>, with a brush you can use right here. Follow the red arrow: go slowly for a thick line and flick away for a point.</p>
       <p class="row"><a class="btn pale" href="#${next.id}">${count() ? 'Continue: ' + next.t : 'Start lesson one'}</a><a class="btn line" href="#studio">Practise any character</a></p></div>
       <div id="heroB"></div></div></section>
     <section class="band"><div class="in"><h2>About two years, at half an hour a day</h2><p class="lead">You will write 福 for a door after a few months and choose your own texts in the second year. <span id="prog">${progress()}</span>.</p>
-      <div class="road">${STAGES.map(s => `<div style="flex:${2.4 + s.months} 1 0"><b>${s.t}</b><small>${s.when}</small></div>`).join('')}</div>
+      <p class="lead">Every stage is open. Follow them in order, or start with the one you want.</p>
+      <nav class="road" aria-label="Stages">${STAGES.map((s, i) => { const L = LESSONS.filter(l => l.st === i), to = L.find(l => !isDone(l.id)) || L[0]; return `<a href="#${to.id}" style="flex:${2.4 + s.months} 1 0"><b>${s.t}</b><small>${s.when}</small><small class="open">Open ${L.length} lessons</small></a>`; }).join('')}</nav>
       ${STAGES.map((s, i) => `<div class="stage"><canvas data-big="${s.ch}" aria-hidden="true"></canvas><div><h3>${s.t} <span lang="zh">${s.h}</span></h3><p>${s.d}</p><small>${s.when}</small></div>
         <ul>${LESSONS.filter(l => l.st === i).map(l => `<li><a href="#${l.id}" data-l="${l.id}" class="${isDone(l.id) ? 'done' : ''}"><span lang="zh">${l.h}</span>${l.t}</a></li>`).join('')}</ul></div>`).join('')}</div></section>
     <section class="band stone"><div class="in"><h2>A daily half hour</h2><p class="lead">Short and daily beats long and weekly. Keep the same order in every stage.</p>
@@ -69,7 +70,7 @@
 
   function studio() {
     const start = store.get('studio', '上善若水');
-    view.innerHTML = `<section class="band head"><div class="in"><div><h1>Practise any character</h1><p class="goal">Type or paste Chinese text. More than 9,000 characters come with a model and stroke order.</p></div><p class="big" lang="zh">练字<i>liànzì</i></p></div></section>
+    view.innerHTML = `<section class="band head"><div class="in"><div><h1>Practise any character</h1><p class="goal">Type or paste Chinese text. More than 9,000 characters come with a model, stroke order and stroke directions.</p></div><p class="big" lang="zh">练字<i>liànzì</i></p></div></section>
     <section class="band"><div class="in studio"><form id="sf"><label for="sText">Characters to practise<input id="sText" lang="zh" maxlength="40" value="${esc(start)}"></label><button class="go">Load</button></form>
       <p class="row">${['永字八法', '春夏秋冬', '山水花鳥', '仁義禮智信', '龍飛鳳舞'].map(t => `<button type="button" data-t="${t}" lang="zh">${t}</button>`).join('')}</p><div id="board"></div></div></section>`;
     const load = t => {

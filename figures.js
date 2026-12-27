@@ -3,31 +3,31 @@
 
 /* ---------- hand-written strokes: [x, y, width, step] in a 1000 x 560 frame ---------- */
 const STROKES = {
-  heng: { h: '横', p: 'héng', en: 'Horizontal', keys: [[252, 298, 10, 0], [224, 284, 36, 0], [224, 300, 66, 1], [246, 312, 80, 1], [310, 306, 70, 2], [500, 288, 66, 2], [700, 268, 68, 2], [756, 252, 70, 3], [792, 268, 96, 3], [784, 280, 88, 4], [744, 280, 60, 4], [700, 278, 10, 4]],
+  heng: { h: '横', p: 'héng', en: 'Horizontal', way: '→', keys: [[252, 298, 10, 0], [224, 284, 36, 0], [224, 300, 66, 1], [246, 312, 80, 1], [310, 306, 70, 2], [500, 288, 66, 2], [700, 268, 68, 2], [756, 252, 70, 3], [792, 268, 96, 3], [784, 280, 88, 4], [744, 280, 60, 4], [700, 278, 10, 4]],
     steps: ['Touch down moving left, against the stroke. This hides the tip.', 'Turn down to the right and press.', 'Lift to about two thirds and travel right, rising a little.', 'Lift again, then press to the lower right.', 'Turn back to the left and lift off inside the stroke.'] },
-  shu: { h: '竖', p: 'shù', en: 'Vertical, dewdrop end', keys: [[508, 104, 10, 0], [490, 76, 36, 0], [486, 88, 70, 1], [504, 112, 88, 1], [504, 170, 70, 2], [500, 300, 66, 2], [500, 408, 68, 2], [499, 446, 74, 3], [500, 470, 82, 3], [503, 448, 54, 4], [502, 416, 10, 4]],
+  shu: { h: '竖', p: 'shù', en: 'Vertical, dewdrop end', way: '↓', keys: [[508, 104, 10, 0], [490, 76, 36, 0], [486, 88, 70, 1], [504, 112, 88, 1], [504, 170, 70, 2], [500, 300, 66, 2], [500, 408, 68, 2], [499, 446, 74, 3], [500, 470, 82, 3], [503, 448, 54, 4], [502, 416, 10, 4]],
     steps: ['Touch down moving up, against the stroke.', 'Turn right and press.', 'Lift a little and pull straight down with the arm.', 'Slow down and settle. The end swells like a drop.', 'Return upward and lift off.'] },
-  needle: { h: '悬针', p: 'xuán zhēn', en: 'Vertical, needle end', keys: [[508, 92, 10, 0], [490, 64, 36, 0], [486, 76, 70, 1], [504, 100, 88, 1], [504, 158, 70, 2], [500, 290, 68, 2], [500, 390, 62, 2], [500, 460, 34, 3], [500, 524, 2, 3]],
+  needle: { h: '悬针', p: 'xuán zhēn', en: 'Vertical, needle end', way: '↓', keys: [[508, 92, 10, 0], [490, 64, 36, 0], [486, 76, 70, 1], [504, 100, 88, 1], [504, 158, 70, 2], [500, 290, 68, 2], [500, 390, 62, 2], [500, 460, 34, 3], [500, 524, 2, 3]],
     steps: ['Touch down moving up, against the stroke.', 'Turn right and press.', 'Pull straight down with even weight.', 'Keep moving and lift slowly over the last third. Never flick.'] },
-  pie: { h: '撇', p: 'piě', en: 'Left sweep', keys: [[632, 92, 10, 0], [612, 70, 36, 0], [616, 92, 72, 1], [606, 150, 58, 2], [552, 272, 54, 2], [464, 382, 42, 3], [380, 450, 25, 3], [296, 498, 2, 3]],
+  pie: { h: '撇', p: 'piě', en: 'Left sweep', way: '↙', keys: [[632, 92, 10, 0], [612, 70, 36, 0], [616, 92, 72, 1], [606, 150, 58, 2], [552, 272, 54, 2], [464, 382, 42, 3], [380, 450, 25, 3], [296, 498, 2, 3]],
     steps: ['Touch down moving up and left.', 'Turn and press to the lower right.', 'Travel down first, then curve left. The arm leads.', 'Carry the ink all the way to the point. Lift as you go.'] },
-  na: { h: '捺', p: 'nà', en: 'Right sweep', keys: [[326, 122, 8, 0], [350, 130, 30, 0], [420, 188, 56, 1], [520, 288, 88, 1], [622, 390, 132, 2], [668, 426, 140, 2], [734, 438, 92, 3], [806, 432, 44, 3], [880, 424, 2, 3]],
+  na: { h: '捺', p: 'nà', en: 'Right sweep', way: '↘', keys: [[326, 122, 8, 0], [350, 130, 30, 0], [420, 188, 56, 1], [520, 288, 88, 1], [622, 390, 132, 2], [668, 426, 140, 2], [734, 438, 92, 3], [806, 432, 44, 3], [880, 424, 2, 3]],
     steps: ['Enter lightly.', 'Move to the lower right and press more with every centimetre.', 'Stop at the heaviest point, the foot.', 'Turn level and lift slowly to a point.'] },
-  dian: { h: '点', p: 'diǎn', en: 'Dot', keys: [[436, 190, 5, 0], [470, 220, 46, 0], [512, 268, 100, 1], [546, 308, 128, 1], [548, 324, 112, 2], [520, 318, 60, 3], [486, 298, 10, 3]],
+  dian: { h: '点', p: 'diǎn', en: 'Dot', way: '↘', keys: [[436, 190, 5, 0], [470, 220, 46, 0], [512, 268, 100, 1], [546, 308, 128, 1], [548, 324, 112, 2], [520, 318, 60, 3], [486, 298, 10, 3]],
     steps: ['Enter lightly, pointing to the lower right.', 'Press in one smooth move.', 'Pause for a moment.', 'Turn back under the dot and lift off.'] },
-  ti: { h: '提', p: 'tí', en: 'Rising stroke', keys: [[362, 380, 10, 0], [338, 362, 36, 0], [356, 386, 94, 1], [420, 358, 66, 2], [540, 288, 38, 2], [668, 208, 2, 2]],
+  ti: { h: '提', p: 'tí', en: 'Rising stroke', way: '↗', keys: [[362, 380, 10, 0], [338, 362, 36, 0], [356, 386, 94, 1], [420, 358, 66, 2], [540, 288, 38, 2], [668, 208, 2, 2]],
     steps: ['Touch down moving left.', 'Turn and press to the lower right.', 'Travel up to the right and lift to a sharp point.'] },
-  gou: { h: '钩', p: 'gōu', en: 'Vertical with hook', keys: [[528, 92, 10, 0], [510, 64, 36, 0], [506, 76, 70, 1], [524, 100, 88, 1], [524, 158, 70, 2], [520, 300, 66, 2], [520, 408, 70, 2], [514, 448, 76, 3], [502, 466, 84, 3], [478, 446, 62, 4], [430, 404, 30, 4], [388, 372, 2, 4]],
+  gou: { h: '钩', p: 'gōu', en: 'Vertical with hook', way: '↓ ↖', keys: [[528, 92, 10, 0], [510, 64, 36, 0], [506, 76, 70, 1], [524, 100, 88, 1], [524, 158, 70, 2], [520, 300, 66, 2], [520, 408, 70, 2], [514, 448, 76, 3], [502, 466, 84, 3], [478, 446, 62, 4], [430, 404, 30, 4], [388, 372, 2, 4]],
     steps: ['Touch down moving up.', 'Turn right and press.', 'Pull down with even weight.', 'Drift left a little, press and gather the tip.', 'Push to the upper left and lift to a point.'] },
-  zhe: { h: '横折', p: 'héng zhé', en: 'Horizontal with turn', keys: [[300, 150, 10, 0], [264, 136, 34, 0], [262, 150, 64, 0], [288, 160, 76, 0], [340, 154, 64, 1], [500, 138, 58, 1], [640, 122, 60, 1], [684, 108, 62, 2], [722, 130, 100, 2], [720, 166, 88, 3], [710, 240, 72, 3], [698, 340, 68, 3], [690, 430, 72, 4], [686, 466, 80, 4], [692, 446, 50, 4], [694, 420, 10, 4]],
+  zhe: { h: '横折', p: 'héng zhé', en: 'Horizontal with turn', way: '→ ↓', keys: [[300, 150, 10, 0], [264, 136, 34, 0], [262, 150, 64, 0], [288, 160, 76, 0], [340, 154, 64, 1], [500, 138, 58, 1], [640, 122, 60, 1], [684, 108, 62, 2], [722, 130, 100, 2], [720, 166, 88, 3], [710, 240, 72, 3], [698, 340, 68, 3], [690, 430, 72, 4], [686, 466, 80, 4], [692, 446, 50, 4], [694, 420, 10, 4]],
     steps: ['Start like a horizontal.', 'Travel right, rising a little.', 'Lift, then press to the lower right. This makes the shoulder.', 'Pull down and slightly inward.', 'Settle, return and lift off.'] },
-  bo: { round: 1, h: '波磔', p: 'bō zhé', en: 'Clerical wave', keys: [[256, 296, 8, 0], [206, 294, 44, 0], [190, 314, 72, 1], [240, 326, 70, 1], [340, 302, 48, 2], [500, 290, 48, 2], [640, 308, 60, 2], [752, 344, 106, 3], [822, 332, 84, 4], [884, 296, 36, 4], [936, 256, 2, 4]],
+  bo: { round: 1, h: '波磔', p: 'bō zhé', en: 'Clerical wave', way: '→', keys: [[256, 296, 8, 0], [206, 294, 44, 0], [190, 314, 72, 1], [240, 326, 70, 1], [340, 302, 48, 2], [500, 290, 48, 2], [640, 308, 60, 2], [752, 344, 106, 3], [822, 332, 84, 4], [884, 296, 36, 4], [936, 256, 2, 4]],
     steps: ['Touch down moving left.', 'Turn under and press: the silkworm head.', 'Travel right in a shallow arch.', 'Sink and press.', 'Turn up and lift: the swallow’s tail.'] },
-  yuan: { round: 1, h: '圆笔', p: 'yuán bǐ', en: 'Seal line', keys: [[300, 130, 10, 0], [300, 94, 40, 0], [300, 130, 48, 1], [300, 240, 48, 1], [320, 350, 48, 1], [400, 420, 48, 1], [500, 440, 48, 1], [600, 420, 48, 1], [680, 350, 48, 1], [700, 240, 48, 1], [700, 100, 48, 1], [700, 88, 40, 2], [700, 130, 10, 2]],
+  yuan: { round: 1, h: '圆笔', p: 'yuán bǐ', en: 'Seal line', way: '↓ → ↑', keys: [[300, 130, 10, 0], [300, 94, 40, 0], [300, 130, 48, 1], [300, 240, 48, 1], [320, 350, 48, 1], [400, 420, 48, 1], [500, 440, 48, 1], [600, 420, 48, 1], [680, 350, 48, 1], [700, 240, 48, 1], [700, 100, 48, 1], [700, 88, 40, 2], [700, 130, 10, 2]],
     steps: ['Touch down against the stroke, so that the end is round.', 'Travel at one speed and one width. Turn the brush in your fingers around each bend.', 'Return along the line and lift off.'] },
-  lian: { h: '连笔', p: 'lián bǐ', en: 'Linked strokes, as in 三', keys: [[292, 116, 8, 0], [272, 114, 48, 0], [340, 118, 66, 0], [470, 100, 58, 0], [566, 96, 80, 0], [536, 140, 15, 1], [440, 192, 8, 1], [350, 236, 13, 1], [340, 246, 58, 2], [430, 238, 54, 2], [548, 222, 76, 2], [510, 268, 15, 3], [380, 340, 8, 3], [262, 396, 16, 3], [256, 412, 76, 4], [400, 410, 68, 4], [600, 384, 70, 4], [736, 380, 102, 4], [712, 404, 20, 4]],
+  lian: { h: '连笔', p: 'lián bǐ', en: 'Linked strokes, as in 三', way: '→ ↙ → ↙ →', keys: [[292, 116, 8, 0], [272, 114, 48, 0], [340, 118, 66, 0], [470, 100, 58, 0], [566, 96, 80, 0], [536, 140, 15, 1], [440, 192, 8, 1], [350, 236, 13, 1], [340, 246, 58, 2], [430, 238, 54, 2], [548, 222, 76, 2], [510, 268, 15, 3], [380, 340, 8, 3], [262, 396, 16, 3], [256, 412, 76, 4], [400, 410, 68, 4], [600, 384, 70, 4], [736, 380, 102, 4], [712, 404, 20, 4]],
     steps: ['First stroke. Do not close it.', 'Let the tip skate back. The thread is thin because the brush is lifted, not because it is fast.', 'Second stroke starts where the thread lands.', 'Skate back again.', 'Last stroke. Close it, so that the character comes to rest.'] },
-  rao: { round: 1, h: '缠绕', p: 'chán rào', en: 'Continuous loops', keys: Array.from({ length: 41 }, (_, i) => { const a = i / 40 * TAU * 5 + Math.PI; return [180 + i * 15.6 + 92 * Math.cos(a) + 40, 280 + 150 * Math.sin(a), i === 0 || i === 40 ? 4 : 26 + 20 * Math.sin(a + .5), i < 14 ? 0 : i < 28 ? 1 : 2]; }),
+  rao: { round: 1, h: '缠绕', p: 'chán rào', en: 'Continuous loops', way: '↻', keys: Array.from({ length: 41 }, (_, i) => { const a = i / 40 * TAU * 5 + Math.PI; return [180 + i * 15.6 + 92 * Math.cos(a) + 40, 280 + 150 * Math.sin(a), i === 0 || i === 40 ? 4 : 26 + 20 * Math.sin(a + .5), i < 14 ? 0 : i < 28 ? 1 : 2]; }),
     steps: ['Move from the shoulder. The wrist does not touch anything.', 'Press on the way down and lift on the way up, without a stop.', 'Keep the tip in the middle of the line at every turn.'] }
 };
 
@@ -88,6 +88,33 @@ const FIG = {
       <figcaption>Load the whole head with ink, then write with the front half of it.</figcaption>`;
   },
 
+  /* six traditional brushes: their shape, and what each makes of the same movement */
+  brushes(el) {
+    el.innerHTML = `<div class="gallery">${Object.entries(BRUSHES).map(([k, B]) => `<div><canvas class="hang"></canvas><div><h4>${pin(B.h, B.p)} ${B.en}</h4><canvas class="mark"></canvas><p>${B.hair}. ${B.shape}. <b>${B.use}</b></p><button type="button" data-use="${k}">Use this brush</button></div></div>`).join('')}</div><figcaption>Each line above was made by the same movement of the hand: slow, a turn, then a quick exit. Only the brush is different.</figcaption>`;
+    const way = [[70, 105], [330, 80], [430, 92], [470, 150], [560, 182], [760, 150], [930, 70]];
+    el.querySelectorAll('.gallery>div').forEach((d, i) => {
+      const k = Object.keys(BRUSHES)[i], cv = d.querySelector('.mark'), pts = sampleStroke(k, way, BRUSHES[k].size * .78);
+      hangBrush(d.querySelector('.hang'), k, 2.5, 1.55);
+      const go = () => { if (cv.clientWidth) inkPath(fit(cv, 1000, .25), pts); }; go(); new ResizeObserver(go).observe(cv);
+    });
+    const now = id => el.querySelectorAll('[data-use]').forEach(b => { const on = b.dataset.use === id; b.setAttribute('aria-pressed', on); b.textContent = on ? 'On the practice board' : 'Use this brush'; });
+    now(store.get('board', {}).brush || 'jian');
+    el.addEventListener('click', e => { const b = e.target.closest('[data-use]'); if (!b) return; document.dispatchEvent(new CustomEvent('brush', { detail: b.dataset.use })); now(b.dataset.use); });
+    el.closest('.les')?.addEventListener('click', e => { const b = e.target.closest('.rack button'); if (b) now(b.dataset.b); });
+  },
+
+  /* the way each basic stroke travels */
+  ways(el) {
+    const R = [['heng', '→', 'Left to right, rising a little'], ['shu', '↓', 'Top to bottom'], ['pie', '↙', 'Down to the left, lifting'], ['na', '↘', 'Down to the right, pressing'], ['dian', '↘', 'A short press, then back'], ['ti', '↗', 'Up to the right, lifting'], ['gou', '↓ ↖', 'Down, then hook up to the left'], ['zhe', '→ ↓', 'Right, then down']];
+    el.innerHTML = `<div class="ways">${R.map(([k, a, t]) => `<div><canvas></canvas><p><b>${pin(STROKES[k].h, STROKES[k].p)} <em>${a}</em></b><br>${t}</p></div>`).join('')}</div><figcaption>The red dot is where the brush lands. Everything runs left to right or top to bottom. Only sweeps and hooks travel to the left, and only hooks and the rising stroke go up.</figcaption>`;
+    el.querySelectorAll('canvas').forEach((cv, i) => {
+      const k = R[i][0], pts = dense(STROKES[k].keys, 6), X = pts.map(p => p.x), Y = pts.map(p => p.y), cx = (Math.min(...X) + Math.max(...X)) / 2, cy = (Math.min(...Y) + Math.max(...Y)) / 2;
+      /* the main movement only: leave out the tucked-in entry and exit */
+      const main = { heng: [[262, 306], [500, 288], [752, 262]], shu: [[504, 112], [500, 300], [500, 462]], pie: [[612, 100], [592, 180], [552, 272], [464, 382], [340, 474]], na: [[372, 150], [520, 288], [640, 404], [734, 436], [850, 428]], dian: [[462, 214], [512, 268], [550, 314]], ti: [[362, 384], [420, 358], [540, 288], [640, 226]], gou: [[522, 100], [520, 300], [516, 440], [496, 458], [404, 384]], zhe: [[284, 158], [500, 138], [690, 118], [718, 140], [698, 340], [690, 450]] }[k];
+      const go = () => { if (!cv.clientWidth) return; const c = fit(cv, 660, .8); c.translate(330 - cx, 264 - cy); inkPath(c, pts, '#cdc4b8'); arrowLine(c, main, { lw: 9, head: 36, halo: null }); c.fillStyle = RED; c.beginPath(); c.arc(...main[0], 17, 0, TAU); c.fill(); }; go(); new ResizeObserver(go).observe(cv);
+    });
+  },
+
   /* fingers seen from above */
   grip(el) {
     const F = [[182, 'Thumb', '擫', 'yè', 'presses outward', 62, 0], [38, 'Index', '押', 'yā', 'presses inward', 54, 0], [88, 'Middle', '钩', 'gōu', 'hooks toward you', 56, 0], [300, 'Ring', '格', 'gé', 'pushes away from you', 52, 0], [300, 'Little', '抵', 'dǐ', 'supports the ring finger', 46, 62]];
@@ -143,14 +170,14 @@ const FIG = {
   lab(el, arg) {
     const ids = arg.split(','); let id, pts, T, raf;
     el.innerHTML = `${ids.length > 1 ? `<div class="chips">${ids.map(i => `<button type="button" data-i="${i}"><span lang="zh">${STROKES[i].h}</span> ${STROKES[i].en}</button>`).join('')}</div>` : ''}<canvas class="lab"></canvas>
-      <div class="ctl"><button type="button" class="go">Play</button><label>Step through<input type="range" min="0" max="1000" value="1000" aria-label="Position in the stroke"></label></div><ol class="steps"></ol>`;
+      <p class="way"></p><div class="ctl"><button type="button" class="go">Play</button><label>Step through<input type="range" min="0" max="1000" value="1000" aria-label="Position in the stroke"></label></div><ol class="steps"></ol>`;
     const cv = el.querySelector('canvas'), R = el.querySelector('input'), ol = el.querySelector('ol');
     const draw = () => {
       if (!cv.clientWidth) return; const c = fit(cv, 1000, .56), t = R.value / 1000 * T; let n = pts.findIndex(p => p.t > t); if (n < 0) n = pts.length; n = Math.max(2, n);
       inkPath(c, pts, '#e6e0d8'); inkPath(c, pts, INK, 1, n);
       const tip = p => [p.x - p.w * .02, p.y - p.w * .02];
-      c.strokeStyle = '#ff5b52'; c.lineWidth = 4; c.lineJoin = c.lineCap = 'round'; c.beginPath(); pts.slice(0, n).forEach((p, i) => i ? c.lineTo(...tip(p)) : c.moveTo(...tip(p))); c.stroke();
-      const p = pts[n - 1]; if (n < pts.length) { c.strokeStyle = RED; c.lineWidth = 5; c.beginPath(); c.arc(p.x, p.y, Math.max(12, p.w / 2 + 9), 0, TAU); c.stroke(); }
+      arrowLine(c, pts.slice(0, n).map(tip), { col: '#ff5b52', lw: 4, head: 26, every: 120, end: n >= pts.length, halo: null });
+      const p = pts[n - 1], q = pts[Math.max(0, n - 4)]; if (n < pts.length) drawBrush(c, STROKES[id].round ? 'yang' : 'jian', p.x, p.y, { size: STROKES[id].round ? 58 : 74, press: p.w / 88, dir: Math.atan2(p.y - q.y, p.x - q.x), ghost: true, len: 700 });
       c.fillStyle = RED; c.beginPath(); c.arc(pts[0].x, pts[0].y, 9, 0, TAU); c.fill();
       [...ol.children].forEach((li, i) => li.classList.toggle('on', n < pts.length && i === p.s));
     };
@@ -160,7 +187,7 @@ const FIG = {
     };
     const pick = i => {
       id = i; pts = dense(STROKES[i].keys, 5, STROKES[i].round); T = pts[pts.length - 1].t; cancelAnimationFrame(raf); R.value = 1000;
-      ol.innerHTML = STROKES[i].steps.map(s => `<li>${s}</li>`).join(''); el.querySelectorAll('[data-i]').forEach(b => b.setAttribute('aria-pressed', b.dataset.i === i)); draw();
+      el.querySelector('.way').innerHTML = `<b>${pin(STROKES[i].h, STROKES[i].p)} <em>${STROKES[i].way}</em></b> The arrows show the path of the tip.`; ol.innerHTML = STROKES[i].steps.map(s => `<li>${s}</li>`).join(''); el.querySelectorAll('[data-i]').forEach(b => b.setAttribute('aria-pressed', b.dataset.i === i)); draw();
     };
     el.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.i) pick(b.dataset.i); play(); });
     R.addEventListener('input', () => { cancelAnimationFrame(raf); draw(); });
@@ -169,11 +196,14 @@ const FIG = {
 
   /* the eight strokes named on yong */
   async yong8(el) {
-    const L = [['侧', 'cè', 'Dot', 'Leans like a rock about to fall. Press, then turn back.', 500, 122], ['勒', 'lè', 'Horizontal', 'Reined in like a horse. Do not let it slide.', 392, 323], ['努', 'nǔ', 'Vertical', 'Drawn like a bow. Slightly curved, never rigid.', 505, 540], ['趯', 'tì', 'Hook', 'Gather the tip, then kick it out.', 420, 838], ['策', 'cè', 'Rising stroke', 'A touch of the whip. Lift to the right.', 214, 512], ['掠', 'lüè', 'Long left sweep', 'Combs down to the left. Ink reaches the point.', 262, 690], ['啄', 'zhuó', 'Short left sweep', 'A bird pecking. Quick and sharp.', 690, 366], ['磔', 'zhé', 'Right sweep', 'Press to the foot, then open to the right.', 726, 652]];
-    el.innerHTML = `<div class="yong"><svg viewBox="50 40 930 930" role="img" aria-label="The character yong with its eight strokes numbered"></svg><ol>${L.map((l, i) => `<li><b>${pin(l[0], l[1])}</b> ${l[2]}. ${l[3]}</li>`).join('')}</ol></div>`;
+    const L = [['侧', 'cè', 'Dot', 'Leans like a rock about to fall. Press, then turn back.', 612, 104], ['勒', 'lè', 'Horizontal', 'Reined in like a horse. Do not let it slide.', 392, 323], ['努', 'nǔ', 'Vertical', 'Drawn like a bow. Slightly curved, never rigid.', 505, 540], ['趯', 'tì', 'Hook', 'Gather the tip, then kick it out.', 408, 916], ['策', 'cè', 'Rising stroke', 'A touch of the whip. Lift to the right.', 214, 512], ['掠', 'lüè', 'Long left sweep', 'Combs down to the left. Ink reaches the point.', 262, 690], ['啄', 'zhuó', 'Short left sweep', 'A bird pecking. Quick and sharp.', 690, 366], ['磔', 'zhé', 'Right sweep', 'Press to the foot, then open to the right.', 726, 652]];
+    el.innerHTML = `<div class="yong"><svg viewBox="50 40 930 930" role="img" aria-label="The character yong with its eight strokes numbered and an arrow along each one"></svg><ol>${L.map((l, i) => `<li><b>${pin(l[0], l[1])}</b> ${l[2]}. ${l[3]}</li>`).join('')}</ol></div>`;
     try {
       const m = await loadKai('永');
-      el.querySelector('svg').innerHTML = `<g transform="matrix(1 0 0 -1 0 900)" fill="currentColor">${m.d.map(d => `<path d="${d}"/>`).join('')}</g>${L.map((l, i) => `<circle cx="${l[4]}" cy="${l[5]}" r="42" fill="#cb2026" stroke="#fff" stroke-width="6"/><text x="${l[4]}" y="${l[5] + 19}" text-anchor="middle" font-size="54" font-weight="700" fill="#fff">${i + 1}</text>`).join('')}`;
+      /* cut strokes 2 and 3 at their corners to get the eight movements */
+      const top = (l, g) => l.reduce((b, p, i) => g(p) > g(l[b]) ? i : b, 0), R = m.med.map(l => resample(l, 60)), a = top(R[1], p => p[0] - p[1]), z = top(R[1], p => p[1]), k = top(R[2], p => p[0] - p[1] * .5);
+      const ways = [R[0], R[1].slice(0, a + 1), R[1].slice(a, z + 1), R[1].slice(z), R[2].slice(0, k + 1), R[2].slice(k), R[3], R[4]].map(l => 'M' + l.slice(0, Math.max(2, l.length - 2)).map(p => p.map(Math.round).join(' ')).join('L'));
+      el.querySelector('svg').innerHTML = `<defs><marker id="a8" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="44" markerHeight="44" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#cb2026" stroke="#fff" stroke-width="1.4"/></marker></defs><g transform="matrix(1 0 0 -1 0 900)" fill="currentColor">${m.d.map(d => `<path d="${d}"/>`).join('')}</g><g fill="none" stroke-linejoin="round" stroke-linecap="round">${ways.map(d => `<path d="${d}" stroke="#fff" stroke-width="17"/><path d="${d}" stroke="#cb2026" stroke-width="10" marker-end="url(#a8)"/>`).join('')}</g>${L.map((l, i) => `<circle cx="${l[4]}" cy="${l[5]}" r="42" fill="#cb2026" stroke="#fff" stroke-width="6"/><text x="${l[4]}" y="${l[5] + 19}" text-anchor="middle" font-size="54" font-weight="700" fill="#fff">${i + 1}</text>`).join('')}`;
     } catch { el.querySelector('svg').remove(); }
   },
 
@@ -183,7 +213,7 @@ const FIG = {
     el.querySelectorAll('[data-ch]').forEach(async d => {
       const m = await loadModel({ ch: d.dataset.ch }); if (!m.med) { d.textContent = m.ch; return; }
       d.innerHTML = m.med.map(() => '<canvas></canvas>').join('');
-      d.querySelectorAll('canvas').forEach((cv, i) => tile(cv, m, c => { fillModel(c, m, 'rgba(120,105,92,.16)'); fillModel(c, m, INK, 0, i); fillModel(c, m, RED, i, i + 1); }, null));
+      d.querySelectorAll('canvas').forEach((cv, i) => tile(cv, m, c => { fillModel(c, m, 'rgba(120,105,92,.16)'); fillModel(c, m, INK, 0, i); fillModel(c, m, RED, i, i + 1); arrowLine(c, m.med[i], { col: INK, lw: 20, head: 120, halo: null }); }, null));
     });
   },
 

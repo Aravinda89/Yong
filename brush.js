@@ -18,11 +18,12 @@ const BRISTLES = Array.from({ length: 46 }, (_, i) => ({
 }));
 
 /* The mark of a pressed brush is a leaf that points to the upper left. It gives regular
-   script its slanted heads. Points with .o set use a round mark, for seal and clerical. */
-function foot(c, x, y, r, round) {
+   script its slanted heads. shape 1 is a round mark, for seal and clerical; any other number
+   is how full the leaf is, which differs from brush to brush. */
+function foot(c, x, y, r, shape) {
   const q = r * .7071;
-  if (round) { c.moveTo(x + r, y); c.arc(x, y, r, 0, TAU); return; }
-  const k = q * 1.5;
+  if (shape === 1) { c.moveTo(x + r, y); c.arc(x, y, r, 0, TAU); return; }
+  const k = q * (shape || 1.5);
   c.moveTo(x - q, y - q);
   c.bezierCurveTo(x - q * .1 + k * .5, y - q * 1.12 - k * .1, x + q * 1.12 + k * .1, y + q * .1 - k * .5, x + q, y + q);
   c.bezierCurveTo(x + q * .1 - k * .5, y + q * 1.12 + k * .1, x - q * 1.12 - k * .1, y - q * .1 + k * .5, x - q, y - q);
@@ -107,7 +108,7 @@ function loadKai(ch) {
 }
 function keysModel(ch, strokes) {
   const pts = strokes.map(k => dense(k, 7, 1));
-  return { kind: 'keys', ch, pts, med: pts.map(p => p.map(q => [q.x, q.y])) };
+  const med = pts.map(p => p.map(q => [q.x, q.y])); return { kind: 'keys', ch, pts, med, dir: med.map(mainWay) };
 }
 async function glyphModel(ch, font) {
   try { await document.fonts.load(`80px "${font}"`, ch); } catch { }
