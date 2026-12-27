@@ -2,6 +2,8 @@
 
 An interactive course in Chinese calligraphy (书法, *shūfǎ*), from holding the brush to signing a finished scroll.
 
+**[Open the course](https://aravinda89.github.io/Yong/)**
+
 - **21 lessons in five stages:** foundations, strokes, regular script, four more scripts, and composition. About two years at half an hour a day.
 - **A practice board** you write on with a mouse, finger or stylus. It shows stroke order, offers four levels of help (trace, outline, beside, memory) and checks order, position and weight.
 - **Any character:** more than 9,000 come with a model and stroke order.
