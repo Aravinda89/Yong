@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yong 永 calligraphy course</title>
+<meta name="claude:search" content="An interactive course in Chinese calligraphy (shufa), from holding the brush to signing a finished scroll. 21 lessons in five stages, with a brush practice board that shows stroke order and checks your writing, animated stroke diagrams, and a composer for scrolls, couplets and fans. Red and gold couplet-paper opening, white pages, black ink. Also: hanzi brush writing tutorial, kaishu, xingshu, caoshu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;0,800;1,400&family=Alegreya:wght@700;800&family=LXGW+WenKai+TC:wght@400;700&family=Liu+Jian+Mao+Cao&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><a href="#course" class="brand"><span lang="zh">永</span> Yong</a><nav aria-label="Main"><a href="#course">Course</a><a href="#studio">Practise</a><a href="#compose">Compose</a></nav><select id="jump" aria-label="Go to a lesson"></select></header>
+<main id="view"><section class="band"><div class="in"><h1>Learn Chinese calligraphy</h1><p>Grinding the ink. The course needs JavaScript to open.</p></div></section></main>
+<footer class="band"><div class="in"><p>Regular-script models and stroke order come from <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a> through <a href="https://github.com/chanind/hanzi-writer-data">hanzi-writer-data</a>, under the Arphic Public License. Brush fonts: Ma Shan Zheng, Zhi Mang Xing and Liu Jian Mao Cao.</p><p>Seal and clerical characters were drawn for this course as beginner exercises. For serious study, copy a historical model.</p></div></footer>
+<script src="brush.js"></script><script src="board.js"></script><script src="figures.js"></script><script src="lessons.js"></script><script src="compose.js"></script><script src="app.js"></script>
+</body>
+</html>
